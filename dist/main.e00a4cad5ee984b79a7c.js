@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkwebpack_middle=self.webpackChunkwebpack_middle||[]).push([[792],{74(e,r,t){var c=t(338),d=t(848);function l(){return(0,d.jsx)("h1",{children:"Hello, world!"})}(0,c.createRoot)(document.getElementById("root")).render((0,d.jsx)(l,{}))}},e=>{e.O(0,[96],()=>e(e.s=74)),e.O()}]);
+//# sourceMappingURL=main.e00a4cad5ee984b79a7c.js.map
